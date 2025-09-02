@@ -1,0 +1,4 @@
+*.dat
+*.data
+statistics/*.dat
+plot/pictures/*.pdf

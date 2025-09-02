@@ -1,0 +1,24 @@
+100000
+0.01
+4
+4
+1
+4.5
+1
+1
+25
+0.5
+12345
+********************************************************************
+### ALL IS IN REDUCED UNITS ###
+1.nconf(# of configurations)
+2.deltat
+3.m (atoms per side)
+4.density (atoms per unit of volume)
+5.temperature (kbT)
+6.gamma
+7.rc 
+8.mass
+9.a
+10.lambda
+11.seed

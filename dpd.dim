@@ -1,0 +1,10 @@
+c   **********************************************************
+c            Fitxer de dimensions del programa zeqpo.f
+c            Fitxer de dimensions del programa zeqpo.f
+c            Fitxer de dimensions del programa zeqpo.f
+c   **********************************************************
+c
+
+c   1 - Nombre maxim de d'atoms i nombre maxim d'atoms de l'especie 1
+
+      parameter(nmax=1000)
